@@ -2633,7 +2633,7 @@
                         "chest_unopened_img": "images/items/.png",
                         "chest_opened_img": "images/items/_collected.png",
                         "access_rules": [
-                            ""
+                            "sunkencity_boss"
                         ],
                         "visibility_rules": [
                             "$excluded_body"
